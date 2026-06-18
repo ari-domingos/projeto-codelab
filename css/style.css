@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #121214;
+}
+
+.titulo-site,
+.titulo-site span,
+.titulo-noticia {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+p,
+span {
+  font-family: "Inter", sans-serif;
+}
+
+.icon {
+  fill: #17171a;
+  stroke: #e07b67;
+  stroke-width: 7;
+  transition: fill 0.3s;
+  cursor: pointer;
+}
+
+.icon.filled,
+.icon:hover {
+  fill: #e07b67;
+}
+
+/* CABEÇALHO */
+header {
+  background-color: #17171a;
+  width: 100%;
+  height: 283px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.titulo-site {
+  color: #e07b67;
+  font-size: 40px;
+  font-weight: 500;
+  margin: 64px auto 48px auto;
+}
+
+.titulo-site span {
+  color: #ffffff;
+}
+
+.parag-busca {
+  background-color: #202024;
+  color: #afabb6;
+  font-size: 20px;
+  width: 1216px;
+  height: 56px;
+  margin-bottom: 64px;
+  padding-left: 24px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.parag-busca:hover {
+  border: #252529 solid 2px;
+  cursor: pointer;
+}
+
+/* MAIN */
+.container {
+  width: 1216px;
+  height: auto;
+  background-color: #17171a;
+  margin: auto auto 40px auto;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.borda-vermelha:hover {
+  border: #e07b67 solid 2px;
+  cursor: pointer;
+}
+
+.data-icon {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.titulo-noticia {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.parag-small {
+  color: #afabb6;
+  font-size: 20px;
+}
+
+.container span {
+  color: #e07b67;
+  font-size: 16px;
+}
+
+/* TABLET (Telas entre 481px e 768px) */
+@media screen and (max-width: 768px) {
+  .parag-busca,
+  .container {
+    max-width: 704px;
+  }
+}
+
+/* MOBILE (Telas até 480px) */
+@media screen and (max-width: 480px) {
+  header {
+    margin-bottom: 32px;
+  }
+
+  .titulo-site {
+    font-size: 32px;
+  }
+
+  .parag-busca,
+  .container {
+    max-width: 327px;
+  }
+
+  .container {
+    padding: 24px;
+  }
+
+  .titulo-noticia {
+    font-size: 20px;
+  }
+}
